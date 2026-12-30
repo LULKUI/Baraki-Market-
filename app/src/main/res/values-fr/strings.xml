@@ -1,0 +1,72 @@
+<resources>
+    <string name="app_name">Baraki Market</string>
+    <string name="app_tagline">Votre guide commercial et d\'annonces local</string>
+    <string name="app_city">Baraki – Alger</string>
+
+    <string name="nav_home">Accueil</string>
+    <string name="nav_explore">Rubriques</string>
+    <string name="nav_publish">Publier</string>
+    <string name="nav_shops">Boutiques</string>
+    <string name="nav_account">Compte</string>
+
+    <string name="auth_welcome_title">Bienvenue sur Baraki Market</string>
+    <string name="auth_welcome_subtitle">Toutes les boutiques, produits, services, offres et annonces de Baraki au même endroit.</string>
+    <string name="auth_sign_in_google">Se connecter avec Google</string>
+    <string name="auth_feature_shops">Commerces vérifiés</string>
+    <string name="auth_feature_ads">Petites annonces locales</string>
+    <string name="auth_feature_services">Artisans et services</string>
+    <string name="auth_feature_offers">Promotions et offres</string>
+    <string name="auth_disclaimer">La plateforme est un intermédiaire local. Les annonces sont vérifiées avant publication.</string>
+
+    <string name="search_hint">Rechercher une boutique, produit, service…</string>
+    <string name="cta_post_free">Publier gratuitement</string>
+    <string name="cta_add_shop">Ajouter ma boutique</string>
+    <string name="cta_see_all">Voir tout</string>
+    <string name="cta_call">Appeler</string>
+    <string name="cta_whatsapp">WhatsApp</string>
+    <string name="cta_share">Partager</string>
+    <string name="cta_report">Signaler</string>
+    <string name="cta_save">Enregistrer</string>
+    <string name="cta_edit">Modifier</string>
+    <string name="cta_delete">Supprimer</string>
+    <string name="cta_cancel">Annuler</string>
+    <string name="cta_confirm">Confirmer</string>
+    <string name="cta_apply_filters">Appliquer</string>
+    <string name="cta_reset_filters">Réinitialiser</string>
+    <string name="cta_back">Retour</string>
+    <string name="cta_open_map">Voir sur la carte</string>
+    <string name="cta_sign_out">Se déconnecter</string>
+
+    <string name="section_featured_shops">Boutiques en vedette</string>
+    <string name="section_latest_ads">Dernières annonces</string>
+    <string name="section_most_viewed">Les plus vues</string>
+    <string name="section_services">Services à Baraki</string>
+    <string name="section_categories">Catégories</string>
+    <string name="section_shops">Commerces</string>
+    <string name="section_classifieds">Petites annonces</string>
+    <string name="section_offers">Offres et promos</string>
+    <string name="section_wanted">Recherchés</string>
+    <string name="section_similar_ads">Annonces similaires</string>
+
+    <string name="price_on_call">Prix sur appel</string>
+    <string name="currency_dzd">DA</string>
+    <string name="condition_new">Neuf</string>
+    <string name="condition_used">Occasion</string>
+    <string name="condition_service">Service</string>
+    <string name="condition_wanted">Recherche</string>
+    <string name="status_pending">En attente</string>
+    <string name="status_approved">Publiée</string>
+    <string name="status_rejected">Refusée</string>
+
+    <string name="platform_disclaimer">Baraki Market est un intermédiaire local. Les acheteurs et vendeurs sont responsables des détails et accords.</string>
+    <string name="moderation_notice">Les nouvelles annonces sont vérifiées avant publication pour la sécurité de tous.</string>
+
+    <string name="empty_listings_title">Aucune annonce pour le moment</string>
+    <string name="empty_listings_body">Soyez le premier à publier gratuitement dans cette rubrique.</string>
+    <string name="empty_shops_title">Aucune boutique enregistrée</string>
+    <string name="empty_shops_body">Ajoutez votre commerce à Baraki pour atteindre de nouveaux clients.</string>
+    <string name="error_generic">Une erreur est survenue, veuillez réessayer.</string>
+    <string name="language_label">Langue</string>
+    <string name="language_ar_active">Arabe (RTL)</string>
+    <string name="language_fr_ready">Français prêt via les paramètres système.</string>
+</resources>

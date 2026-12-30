@@ -1,0 +1,199 @@
+{
+  "entities": {
+    "UserProfile": {
+      "title": "UserProfile",
+      "description": "Private user account profile and contact settings for Baraki Market. PII is restricted to owner and admins.",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string", "description": "Owner Firebase Auth UID." },
+        "displayName": { "type": "string", "description": "User display name." },
+        "email": { "type": "string", "description": "User email address (PII)." },
+        "phone": { "type": "string", "description": "Optional Algerian phone number (PII)." },
+        "whatsapp": { "type": "string", "description": "Optional WhatsApp number (PII)." },
+        "neighborhood": { "type": "string", "description": "Preferred Baraki neighborhood." },
+        "role": { "type": "string", "enum": ["user", "admin"], "description": "Server/admin managed role." },
+        "suspended": { "type": "boolean", "description": "Whether the account is suspended by admin." },
+        "createdAt": { "type": "string", "format": "date-time", "description": "Set via FieldValue.serverTimestamp()." },
+        "updatedAt": { "type": "string", "format": "date-time", "description": "Set via FieldValue.serverTimestamp()." }
+      },
+      "required": ["userId", "displayName", "email", "role", "suspended", "createdAt", "updatedAt"]
+    },
+    "FavoriteItem": {
+      "title": "FavoriteItem",
+      "description": "Bookmarked listing saved inside a user's private favorites subcollection.",
+      "type": "object",
+      "properties": {
+        "listingId": { "type": "string", "description": "Referenced listing document ID." },
+        "title": { "type": "string", "description": "Snapshot title of the listing." },
+        "priceDzd": { "type": "integer", "description": "Listing price in Algerian dinars." },
+        "contactOnCall": { "type": "boolean", "description": "True if price is shown on call." },
+        "neighborhood": { "type": "string", "description": "Baraki neighborhood." },
+        "photo": { "type": "string", "description": "Optional thumbnail preset or compact image data URI." },
+        "type": { "type": "string", "enum": ["classified", "service", "offer", "wanted"] },
+        "createdAt": { "type": "string", "format": "date-time", "description": "Set via FieldValue.serverTimestamp()." }
+      },
+      "required": ["listingId", "title", "priceDzd", "contactOnCall", "neighborhood", "type", "createdAt"]
+    },
+    "Category": {
+      "title": "Category",
+      "description": "Marketplace category managed by platform admins.",
+      "type": "object",
+      "properties": {
+        "nameAr": { "type": "string" },
+        "nameFr": { "type": "string" },
+        "iconKey": { "type": "string" },
+        "section": { "type": "string", "enum": ["all", "shops", "classified", "service", "offer", "wanted"] },
+        "sortOrder": { "type": "integer" },
+        "active": { "type": "boolean" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["nameAr", "iconKey", "section", "sortOrder", "active", "createdAt", "updatedAt"]
+    },
+    "Shop": {
+      "title": "Shop",
+      "description": "Commercial shop profile in Baraki with moderation status and contact details.",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string" },
+        "ownerName": { "type": "string" },
+        "name": { "type": "string" },
+        "activityType": { "type": "string" },
+        "description": { "type": "string" },
+        "address": { "type": "string" },
+        "neighborhood": { "type": "string" },
+        "phone": { "type": "string" },
+        "whatsapp": { "type": "string" },
+        "hours": { "type": "string" },
+        "daysOff": { "type": "string" },
+        "locationHint": { "type": "string" },
+        "latitude": { "type": "number" },
+        "longitude": { "type": "number" },
+        "photos": { "type": "array", "description": "Up to 4 preset keys or compact JPEG data URIs." },
+        "products": { "type": "array", "description": "Up to 20 short product/service labels." },
+        "featured": { "type": "boolean" },
+        "verified": { "type": "boolean" },
+        "status": { "type": "string", "enum": ["pending", "approved", "rejected"] },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": [
+        "userId", "ownerName", "name", "activityType", "description", "address",
+        "neighborhood", "phone", "hours", "photos", "products", "featured",
+        "verified", "status", "createdAt", "updatedAt"
+      ]
+    },
+    "ShopReview": {
+      "title": "ShopReview",
+      "description": "Customer review and star rating for a Baraki shop.",
+      "type": "object",
+      "properties": {
+        "shopId": { "type": "string" },
+        "userId": { "type": "string" },
+        "authorName": { "type": "string" },
+        "rating": { "type": "integer" },
+        "comment": { "type": "string" },
+        "status": { "type": "string", "enum": ["published"] },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["shopId", "userId", "authorName", "rating", "status", "createdAt"]
+    },
+    "Listing": {
+      "title": "Listing",
+      "description": "Classified ad, service, offer/discount, or wanted request published in Baraki Market.",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string" },
+        "publisherName": { "type": "string" },
+        "shopId": { "type": "string" },
+        "shopName": { "type": "string" },
+        "title": { "type": "string" },
+        "description": { "type": "string" },
+        "type": { "type": "string", "enum": ["classified", "service", "offer", "wanted"] },
+        "category": { "type": "string" },
+        "condition": { "type": "string", "enum": ["new", "used", "service", "wanted"] },
+        "priceDzd": { "type": "integer" },
+        "contactOnCall": { "type": "boolean" },
+        "neighborhood": { "type": "string" },
+        "phone": { "type": "string" },
+        "whatsapp": { "type": "string" },
+        "contactMethod": { "type": "string", "enum": ["call", "whatsapp", "both"] },
+        "photos": { "type": "array", "description": "Up to 4 preset keys or compact JPEG data URIs." },
+        "viewsCount": { "type": "integer" },
+        "featured": { "type": "boolean" },
+        "status": { "type": "string", "enum": ["pending", "approved", "rejected"] },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": [
+        "userId", "publisherName", "title", "description", "type", "category",
+        "condition", "priceDzd", "contactOnCall", "neighborhood", "phone",
+        "contactMethod", "photos", "viewsCount", "featured", "status",
+        "createdAt", "updatedAt"
+      ]
+    },
+    "Report": {
+      "title": "Report",
+      "description": "Safety/abuse report submitted by a user for admin moderation.",
+      "type": "object",
+      "properties": {
+        "reporterId": { "type": "string" },
+        "reporterName": { "type": "string" },
+        "targetType": { "type": "string", "enum": ["listing", "shop", "user"] },
+        "targetId": { "type": "string" },
+        "targetTitle": { "type": "string" },
+        "reason": { "type": "string" },
+        "details": { "type": "string" },
+        "status": { "type": "string", "enum": ["open", "resolved", "dismissed"] },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": [
+        "reporterId", "reporterName", "targetType", "targetId", "targetTitle",
+        "reason", "status", "createdAt", "updatedAt"
+      ]
+    },
+    "AdminRecord": {
+      "title": "AdminRecord",
+      "description": "Server-managed administrator role record keyed by Firebase UID.",
+      "type": "object",
+      "properties": {
+        "grantedAt": { "type": "string", "format": "date-time" }
+      }
+    }
+  },
+  "firestore": {
+    "/users/{userId}": {
+      "schema": { "$ref": "#/entities/UserProfile" },
+      "description": "Private user account profiles and contact details."
+    },
+    "/users/{userId}/favorites/{listingId}": {
+      "schema": { "$ref": "#/entities/FavoriteItem" },
+      "description": "Owner-only saved favorite listings."
+    },
+    "/admins/{adminUid}": {
+      "schema": { "$ref": "#/entities/AdminRecord" },
+      "description": "Trusted admin role lookup records."
+    },
+    "/categories/{categoryId}": {
+      "schema": { "$ref": "#/entities/Category" },
+      "description": "Marketplace categories managed by admins."
+    },
+    "/shops/{shopId}": {
+      "schema": { "$ref": "#/entities/Shop" },
+      "description": "Baraki commercial shops directory."
+    },
+    "/shops/{shopId}/reviews/{reviewId}": {
+      "schema": { "$ref": "#/entities/ShopReview" },
+      "description": "Customer reviews attached to a shop."
+    },
+    "/listings/{listingId}": {
+      "schema": { "$ref": "#/entities/Listing" },
+      "description": "Classifieds, services, offers, and wanted requests."
+    },
+    "/reports/{reportId}": {
+      "schema": { "$ref": "#/entities/Report" },
+      "description": "Moderation reports submitted by users."
+    }
+  }
+}

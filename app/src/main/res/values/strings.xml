@@ -1,0 +1,79 @@
+<resources>
+    <string name="app_name">براقي ماركت</string>
+    <string name="app_tagline">دليلك التجاري والإعلاني المحلي</string>
+    <string name="app_city">براقي – الجزائر</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">الرئيسية</string>
+    <string name="nav_explore">الأقسام</string>
+    <string name="nav_publish">نشر</string>
+    <string name="nav_shops">المحلات</string>
+    <string name="nav_account">حسابي</string>
+
+    <!-- Auth -->
+    <string name="auth_welcome_title">مرحباً بك في براقي ماركت</string>
+    <string name="auth_welcome_subtitle">كل محلات براقي ومنتجاتها وخدماتها وعروضها وإعلاناتها في منصة واحدة منظمة وسهلة الاستخدام.</string>
+    <string name="auth_sign_in_google">تسجيل الدخول بحساب Google</string>
+    <string name="auth_feature_shops">محلات تجارية موثوقة</string>
+    <string name="auth_feature_ads">إعلانات مبوبة يومية</string>
+    <string name="auth_feature_services">حرفيون وخدمات قريبة</string>
+    <string name="auth_feature_offers">عروض وتخفيضات محلية</string>
+    <string name="auth_disclaimer">المنصة وسيط إعلاني محلي، وتتم مراجعة الإعلانات قبل النشر.</string>
+
+    <!-- Common Actions -->
+    <string name="search_hint">ابحث عن محل، منتج، خدمة أو إعلان…</string>
+    <string name="cta_post_free">أضف إعلانك مجانًا</string>
+    <string name="cta_add_shop">أضف محلك</string>
+    <string name="cta_see_all">عرض الكل</string>
+    <string name="cta_call">اتصال</string>
+    <string name="cta_whatsapp">واتساب</string>
+    <string name="cta_share">مشاركة</string>
+    <string name="cta_report">إبلاغ</string>
+    <string name="cta_save">حفظ</string>
+    <string name="cta_edit">تعديل</string>
+    <string name="cta_delete">حذف</string>
+    <string name="cta_cancel">إلغاء</string>
+    <string name="cta_confirm">تأكيد</string>
+    <string name="cta_apply_filters">تطبيق التصفية</string>
+    <string name="cta_reset_filters">إعادة الضبط</string>
+    <string name="cta_back">رجوع</string>
+    <string name="cta_open_map">الموقع على الخريطة</string>
+    <string name="cta_sign_out">تسجيل الخروج</string>
+
+    <!-- Sections -->
+    <string name="section_featured_shops">المحلات المميزة</string>
+    <string name="section_latest_ads">أحدث الإعلانات المنشورة</string>
+    <string name="section_most_viewed">الأكثر مشاهدة</string>
+    <string name="section_services">الخدمات المتوفرة في براقي</string>
+    <string name="section_categories">التصنيفات</string>
+    <string name="section_shops">المحلات التجارية</string>
+    <string name="section_classifieds">الإعلانات المبوبة</string>
+    <string name="section_offers">العروض والتخفيضات</string>
+    <string name="section_wanted">المطلوب والبحث عنه</string>
+    <string name="section_similar_ads">إعلانات مشابهة</string>
+
+    <!-- Pricing & Status -->
+    <string name="price_on_call">السعر عند الاتصال</string>
+    <string name="currency_dzd">د.ج</string>
+    <string name="condition_new">جديد</string>
+    <string name="condition_used">مستعمل</string>
+    <string name="condition_service">خدمة</string>
+    <string name="condition_wanted">طلب</string>
+    <string name="status_pending">قيد المراجعة</string>
+    <string name="status_approved">منشور</string>
+    <string name="status_rejected">مرفوض</string>
+
+    <!-- Disclaimers -->
+    <string name="platform_disclaimer">تعمل منصة «براقي ماركت» كوسيط إعلاني محلي لتسهيل التواصل بين سكان مدينة براقي وأصحاب المحلات. تقع مسؤولية صحة تفاصيل المنتج أو الخدمة والاتفاق والسعر على البائع والمشتري مباشرة.</string>
+    <string name="moderation_notice">تتم مراجعة الإعلانات الجديدة قبل نشرها للعموم لضمان الجودة والأمان وحماية مستخدمي المنصة.</string>
+
+    <!-- Empty & Errors -->
+    <string name="empty_listings_title">لا توجد إعلانات مطابقة حالياً</string>
+    <string name="empty_listings_body">كن أول من ينشر إعلانه مجاناً في هذا القسم ليصل إلى سكان براقي.</string>
+    <string name="empty_shops_title">لا توجد محلات مسجلة بعد</string>
+    <string name="empty_shops_body">هل تملك محلاً أو مشروعاً في براقي؟ أضف متجرك الآن وعرّف به الزبائن.</string>
+    <string name="error_generic">حدث خطأ غير متوقع، يرجى المحاولة مجدداً.</string>
+    <string name="language_label">اللغة</string>
+    <string name="language_ar_active">العربية (RTL) — مفعلة</string>
+    <string name="language_fr_ready">الفرنسية مدعومة في بنية التطبيق وقابلة للتفعيل من إعدادات النظام.</string>
+</resources>

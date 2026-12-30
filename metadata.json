@@ -1,0 +1,6 @@
+{
+  "name": "براقي ماركت",
+  "description": "الدليل التجاري والإعلاني المحلي لسكان مدينة براقي – الجزائر: محلات تجارية، إعلانات مبوبة، خدمات، عروض وتخفيضات، وطلبات.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
